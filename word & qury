@@ -1,0 +1,34 @@
+Creating database 
+Import 3 tables
+Set pk,fk,data (date) tybe,data tybes fields
+ sql query calculate due date 2 months
+3 queries
+Who had tablate01 on loan on 20 March
+What equipment is out on loan on 1 April
+A list of equipment ,users and dates due for return in May
+design tool to create ERD
+
+
+SELECT *
+FROM userlist
+JOIN loan
+ON userlist.user_id = loan.user_id
+WHERE equipment_id = 'tablet01';
+
+SELECT *
+FROM loan
+WHERE date_borrowed <= '2026-04-01'
+AND (date_returned > '2026-04-01'
+OR status = 'out');
+
+SELECT equipment_id, Firstname, Surname, due_date
+FROM loan
+JOIN userlist
+ON loan.user_id = userlist.user_id
+WHERE MONTH(due_date) = 5;  
+
+
+
+ALTER TABLE loan
+MODIFY COLUMN due_date DATE AS (DATE_ADD(date_borrowed, INTERVAL 2 MONTH)) STORED;  
+

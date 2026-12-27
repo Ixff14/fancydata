@@ -1,0 +1,92 @@
+==================================================
+SLIDE 1
+Tracking System
+Fatima Abbas Alibrahim
+
+==================================================
+SLIDE 2
+Purpose of the Application
+
+Using paper lists to lend IT equipment (such as projectors,
+cameras, and tablets) causes many problems. Devices get lost,
+users return them late, and two people might book the same device.
+
+The purpose of this app is to easily manage the borrowing and
+returning of IT equipment for staff and trainees.
+
+This app helps to:
+• Know who has each device
+• See which devices are on loan
+• Know when each device must be returned
+• Search the borrowing history of a device
+
+==================================================
+SLIDE 3
+Benefits For
+
+STAFF
+• Clear custody and fewer disputes: Digital records show who
+  borrowed a device and when.
+• Faster access to equipment: The table page shows which devices
+  are on loan, so less time is spent searching.
+• Less paperwork: QR code scanning replaces paper lists.
+
+TRAINEES
+• Simple self-service checkout: Trainees scan the QR code, enter
+  their name, and save.
+• Clear due date: A message shows the return date after sign-out.
+• Easy to use: No paper forms are needed.
+
+IT SUPPORT
+• Device history: Technicians can search a device to see who
+  borrowed it.
+• Clear accountability: Dated records show who has each device,
+  making overdue returns easier to follow up.
+• Better control: One database keeps track of loaned equipment.
+
+==================================================
+SLIDE 4
+Industry Standards
+
+SECURITY
+Application security standards include secure coding and testing
+practices, secure development frameworks, and management controls.
+• ISO/IEC 27034: Application security for in-house, outsourced,
+  and third-party software.
+• ISO/IEC 27001 and SOC 2: Widely used for information security
+  management and customer assurance, especially in SaaS and cloud.
+
+PERFORMANCE
+There is no single rule for application performance. Teams use
+service level agreements (SLAs) and common targets:
+• Availability: Often 99.9% or higher for commercial apps and
+  99.99% or higher for critical systems.
+• Response time: Measured using averages, percentiles, and
+  Time to First Byte (TTFB).
+• Error rate: Often kept under 1%, and 0.1% or lower for
+  critical paths.
+
+QUALITY
+• ISO/IEC 25010:2023: Product quality model for software.
+• ISO 9001:2026: Certifiable standard for quality management
+  systems in organizations.
+• ISO/IEC/IEEE 90003:2018: Guidance for applying ISO 9001:2015
+  to software engineering.
+
+USABILITY
+• User control and freedom: Users feel in control and always
+  know where they are in the app.
+• Accuracy: Titles, labels, and messages are free from errors,
+  and calculations are correct.
+• Error handling and prevention: The system prevents errors where
+  possible and explains them in simple terms.
+
+==================================================
+SLIDE 5
+How the App Meets Industry Standards
+
+Screenshot of the testing table
+
+==================================================
+SLIDE 6
+Screenshots of the App

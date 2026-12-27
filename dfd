@@ -1,0 +1,40 @@
+                             DATA FLOW DIAGRAM
+
++------------+                  +----------------------+                  +---------+
+|            |     QR code      | 1.0                  |  Request device  |         |
+|            | ---------------> | Scan QR code and     |  details         |         |
+|            |                  | show equipment       | ---------------> |         |
+|            |                  | details              | <--------------- |         |
+|            |                  |                      |  Device details  |         |
+|            |                  +----------------------+                  |         |
+|            |                             | Device details               |         |
+|            |                             v                              |         |
+|            |  Borrower name,  +----------------------+  Device name,    |         |
+|            |  sign-out        | 2.0                  |  borrower name,  |         |
+|            | ---------------> | Enter and verify     |  date, status    |         |
+|            |                  | borrower details     |  update          |         |
+|            |                  | and sign out         | ---------------> |         |
+|            |                  |                      | <--------------- |         |
+|            |                  |                      |  Status: out,    |         |
+|            |                  |                      |  date            |   D1    |
+|  Borrower  |                  +----------------------+                  |   DB    |
+|            |                             | Device name, date            |         |
+|            |                             v                              |         |
+|            |                  +----------------------+  Return due date |         |
+|            |                  | 3.0                  | ---------------> |         |
+|            |                  | Calculate loan due   | <--------------- |         |
+|            |                  | date (2 months)      |  Due date saved  |         |
+|            |                  +----------------------+                  |         |
+|            |                             | Due date, device details     |         |
+|            |                             v                              |         |
+|            |                  +----------------------+  Borrower name,  |         |
+|            |                  | 4.0                  |  device name,    |         |
+|            |                  | Display alert        |  date            |         |
+|            |                  | message              | ---------------> |         |
+|            | <--------------- |                      | <--------------- |         |
+|            |  Confirmation    |                      |  Borrower name,  |         |
+|            |  message,        |                      |  device name,    |         |
+|            |  borrower name,  |                      |  due date        |         |
+|            |  device name,    |                      |                  |         |
+|            |  due date        |                      |                  |         |
++------------+                  +----------------------+                  +---------+
